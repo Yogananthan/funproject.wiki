@@ -1,1 +1,1 @@
-javascript:alert(1);
+[xss](javascript:alert(1);)
